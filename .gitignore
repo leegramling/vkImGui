@@ -1,0 +1,30 @@
+# CMake build trees
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+
+# Compiled objects, libraries, and executables
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app/
+
+# Vendored generated shader binaries
+external/vk-bootstrap/example/shaders/*.spv
+
+# Editor and local environment files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+imgui.ini
